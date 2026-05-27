@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<!--
+  Declare your launcher icon here once you have a 70x70 PNG ready.
+  Replace "placeholder" with the real file when you have artwork.
+-->
+<drawables>
+    <!--
+    <bitmap id="LauncherIcon" filename="launcher_icon.png"/>
+    -->
+</drawables>

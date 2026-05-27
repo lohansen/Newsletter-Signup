@@ -1,0 +1,6 @@
+# Activity Timer - Garmin Connect IQ build configuration
+project.manifest = manifest.xml
+
+# Source and resources are automatically discovered from these paths
+base.sourcePath = source
+base.resourcePath = resources

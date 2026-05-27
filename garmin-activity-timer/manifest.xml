@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+  <iq:application
+    entry="ActivityTimerApp"
+    id="a3421feed289106a538cb9547ab12e44"
+    launchLabel="Activity Timer"
+    minApiLevel="4.0.0"
+    type="app"
+    version="1.0.0">
+
+    <iq:products>
+      <!-- Fenix 8 family -->
+      <iq:product id="fenix8"/>
+      <iq:product id="fenix8s"/>
+      <iq:product id="fenix8solar"/>
+    </iq:products>
+
+    <iq:permissions>
+      <iq:uses-permission id="FitRecording"/>
+    </iq:permissions>
+
+    <iq:languages>
+      <iq:language>eng</iq:language>
+    </iq:languages>
+
+  </iq:application>
+</iq:manifest>

@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<strings>
+    <string id="AppName">Activity Timer</string>
+    <string id="LabelRunning">RUNNING</string>
+    <string id="LabelStopped">STOPPED</string>
+    <string id="LabelLap">Lap</string>
+</strings>
